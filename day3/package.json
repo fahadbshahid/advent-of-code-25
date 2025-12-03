@@ -1,0 +1,21 @@
+{
+  "name": "day-3",
+  "version": "1.0.0",
+  "description": "Day 3 of advent of code 2025",
+  "license": "ISC",
+  "author": "fahadbshahid",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "vitest",
+      "main": "npx ts-node index.ts"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "vitest": "^4.0.15"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
